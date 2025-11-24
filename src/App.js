@@ -1,23 +1,19 @@
-import logo from './logo.svg';
+import React from 'react';
+import AddTask from './components/AddTask';
+import ListTask from './components/ListTask';
 import './App.css';
-
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+       <header className="app-header">
+          <h1>Todo Application</h1>
+          <p>Manage your tasks efficiently</p>
+        </header>
+        
+        <main className="app-main">
+          <AddTask />
+          <ListTask />
+        </main>
     </div>
   );
 }
